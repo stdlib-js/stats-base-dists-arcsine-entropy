@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-10-31)
+## Unreleased (2026-12-08)
 
 <section class="commits">
 
@@ -12,6 +12,9 @@
 
 <details>
 
+-   [`75382b3`](https://github.com/stdlib-js/stdlib/commit/75382b370f012e8d083292e07a4942eb865f6c0d) - **docs:** update Markdown equation elements _(by stdlib-bot)_
+-   [`9c3df39`](https://github.com/stdlib-js/stdlib/commit/9c3df39b538b735a156713bf842b66e30c9fc353) - **docs:** update Markdown equation SVGs _(by stdlib-bot)_
+-   [`73b9ce4`](https://github.com/stdlib-js/stdlib/commit/73b9ce42fd124d608cf49d7df4c79e18c7f2705a) - **docs:** fix README equations in `stats/base/dists/arcsine` [(#16225)](https://github.com/stdlib-js/stdlib/pull/16225) _(by Prashant Kumar Yadav)_
 -   [`4393fd1`](https://github.com/stdlib-js/stdlib/commit/4393fd1a32d4bc0e0ad22b2c3e5e9b8a122f5940) - **test:** migrate `stats/base/dists/arcsine/entropy` to ULP-based assertions [(#14497)](https://github.com/stdlib-js/stdlib/pull/14497) _(by Philipp Burckhardt)_
 -   [`f38e8a7`](https://github.com/stdlib-js/stdlib/commit/f38e8a7b433e0e9888eb57c83f4374073089ad85) - **docs:** clean-up parameters in Julia fixtures scripts _(by Philipp Burckhardt)_
 
@@ -25,9 +28,10 @@
 
 ### Contributors
 
-A total of 1 person contributed to this release. Thank you to this contributor:
+A total of 2 people contributed to this release. Thank you to the following contributors:
 
 -   Philipp Burckhardt
+-   Prashant Kumar Yadav
 
 </section>
 
