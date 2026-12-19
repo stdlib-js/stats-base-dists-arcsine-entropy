@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-12-11)
+## Unreleased (2026-12-19)
 
 <section class="commits">
 
@@ -12,6 +12,7 @@
 
 <details>
 
+-   [`67c01ca`](https://github.com/stdlib-js/stdlib/commit/67c01caeeb6fe4a5aa5f43297d3960f613e662d8) - **refactor:** use `constants/float64/nan` in `stats/base/dists/arcsine/entropy` [(#17657)](https://github.com/stdlib-js/stdlib/pull/17657) _(by Debojit Dey)_
 -   [`619e10f`](https://github.com/stdlib-js/stdlib/commit/619e10f86813acacefc5467d10e3c6be2bb8d521) - **docs:** update Markdown equation elements _(by stdlib-bot)_
 -   [`75382b3`](https://github.com/stdlib-js/stdlib/commit/75382b370f012e8d083292e07a4942eb865f6c0d) - **docs:** update Markdown equation elements _(by stdlib-bot)_
 -   [`9c3df39`](https://github.com/stdlib-js/stdlib/commit/9c3df39b538b735a156713bf842b66e30c9fc353) - **docs:** update Markdown equation SVGs _(by stdlib-bot)_
@@ -29,8 +30,9 @@
 
 ### Contributors
 
-A total of 2 people contributed to this release. Thank you to the following contributors:
+A total of 3 people contributed to this release. Thank you to the following contributors:
 
+-   Debojit Dey
 -   Philipp Burckhardt
 -   Prashant Kumar Yadav
 
